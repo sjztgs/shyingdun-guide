@@ -1,0 +1,9 @@
+title: 婚姻情感咨询服务清单
+description: 按情感解惑、挽救婚姻、分离第三者、情商提升、婚姻危机干预和感情修复分类整理，附咨询边界与隐私说明。
+url: https://guide.shyingdun.com
+baseurl: ""
+lang: zh-CN
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
