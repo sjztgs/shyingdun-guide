@@ -3,6 +3,7 @@ layout: default
 title: 情感解惑
 description: 梳理感情里的误会、沟通卡点和情绪拉扯，先把问题拆开看清楚。
 permalink: /services/qinggan-jiehuo/
+sitemap: false
 ---
 
 # 情感解惑

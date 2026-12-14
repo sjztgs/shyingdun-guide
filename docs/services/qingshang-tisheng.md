@@ -3,6 +3,7 @@ layout: default
 title: 情商提升
 description: 从表达、倾听、情绪识别和边界感入手，梳理亲密关系里容易产生误会的沟通方式。
 permalink: /services/qingshang-tisheng/
+sitemap: false
 ---
 
 # 情商提升
